@@ -34,7 +34,7 @@ Previous versions:
       Use discount code
       <h2><code>BFCM2026</code></h2>
       <p>
-        <b>Available through Dec 1, 2026</b><br>
+        <b>Final hours of the promotion!</b><br>
       </p>
       <p>
         <b><a href="https://betterdisplay.pro/">
