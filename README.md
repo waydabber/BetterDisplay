@@ -18,35 +18,9 @@ Previous versions:
 
 <br/>
 
-<div align="center">
 <a href="https://github.com/waydabber/BetterDisplay/releases"><img src="https://img.shields.io/github/downloads/waydabber/BetterDisplay/total.svg?style=flat&color=blue" alt="Total downloads"/></a>
 <a href="https://github.com/waydabber/BetterDisplay/releases"><img src="https://img.shields.io/badge/platform-macOS-lightgrey.svg?style=flat&color=blue" alt="Platform: macOS"/></a>
 <a href="https://discord.gg/aKe5yCWXSp"><img src="https://img.shields.io/discord/903276571773771796?label=chat&style=flat&color=blue&logo=discord" alt="BetterDisplay Discord community"/></a>
-</div>
-
-<br/>
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <h3>🎉 Black Friday &amp; Cyber Monday 2026</h2>
-      <h2>Get 33% off BetterDisplay Pro!</h1>
-      Use discount code
-      <h2><code>BFCM2026</code></h2>
-      <p>
-        <b>Final hours of the promotion!</b><br>
-      </p>
-      <p>
-        <b><a href="https://betterdisplay.pro/">
-          Get BetterDisplay Pro
-        </a></b>
-      </p>
-      <p>
-        <i>One-time purchase · At least 2 years of free updates · Yours forever</i><br /><br />
-      </p>
-    </td>
-  </tr>
-</table>
 
 </div>
 
