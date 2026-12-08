@@ -8,6 +8,7 @@
 
 <sub>
 <b>macOS 27 Golden Gate, macOS 26 Tahoe:</b> Download <a href="https://github.com/waydabber/BetterDisplay/releases/download/v5.3.3/BetterDisplay-v5.3.3.dmg">BetterDisplay v5.3.3</a><br/>
+(also available is the <a href="https://github.com/waydabber/BetterDisplay/releases/download/v5.4.0/BetterDisplay-v5.4.0-pre-release.dmg">BetterDisplay v5.4.0 pre-release</a> with the latest features)<br/>
 <b>macOS Sequoia, Sonoma, Ventura:</b> Download <a href="https://github.com/waydabber/BetterDisplay/releases/download/v4.3.7/BetterDisplay-v4.3.7.dmg">BetterDisplay v4.3.7</a><br/>
 Previous versions:
 <a href="https://github.com/waydabber/BetterDisplay/releases/download/v3.5.6/BetterDisplay-v3.5.6b.dmg">v3.5.6</a> |
