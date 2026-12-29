@@ -166,7 +166,6 @@ Thank you to everyone who contributes translations and improvements.
 - **Technical support and community:** [BetterDisplay Discord](https://discord.gg/aKe5yCWXSp)
 - **Questions and feature discussions:** [GitHub Discussions](https://github.com/waydabber/BetterDisplay/discussions)
 - **Purchase and payment support:** [Paddle Support](https://paddle.net)
+- **Developer contact:** [Contact Form](https://kodeonsoftware.com/#betterdisplay)
 
 BetterDisplay is developed by [@waydabber](https://github.com/waydabber) at [Kodeon Software](https://kodeonsoftware.com). Paddle is the app’s reseller.
-
-For licensing inquiries, email <span>info<i>&#64;</i>kodeon</span>software<i>&#46;</i><span>com</span>. Please use Discord for technical support.
